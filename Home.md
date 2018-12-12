@@ -48,7 +48,7 @@ $$= \phi_0\langle t|\phi_{\upsilon}\times\cdots\times \phi_1.$$
 
 
 * U. First, J. B. Wilson, **Tensor Allegories, Multifunctors and Oviles**, (preprint) 2014.
-* U. First, J. Maglion, J. B. Wilson **A coorespondence between tensors, polynomials, and operators**, 2016-2018.
+* U. First, J. Maglione, J. B. Wilson **A coorespondence between tensors, polynomials, and operators**, 2016-2018.
 * *eMAG: experimental Multilinear Algebra Group** General purpose software developed for high-dimensional tensors.
   + J. Maglione, J. B. Wilson, 2016--present
   + with contributions from P.A. Brooksbank.  
